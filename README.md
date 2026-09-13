@@ -1,9 +1,13 @@
+
+
 # AS OF 1/1/2025 DEVELOPMENT IS PAUSED DUE TO PERSONAL REASONS
 # AS OF 1/1/2025 DEVELOPMENT IS PAUSED DUE TO PERSONAL REASONS
 # AS OF 1/1/2025 DEVELOPMENT IS PAUSED DUE TO PERSONAL REASONS
 
 # RenderTools
 A Mod That adds various rendering things to make life easier and more fun.
+
+JDK 17 is required to build this project.
 
 # Credits
 Big thanks to following Creators:
